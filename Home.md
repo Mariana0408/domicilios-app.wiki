@@ -6,13 +6,7 @@ Sistema para organizar y controlar la información de los establecimientos aliad
 
 ## Integrantes
 
-| Nombre | Código |
-|---|---|---|
-| Mariana Vivero Aristizábal |  | 22500473 |  
-| Mariana Pineda Yacup |  | ?|
-| Laura Correa Duque |  | ? |
-| Daniela Cabrera |  | ? |
-
+Mariana Vivero, Laura Correa, Daniela Cabrera, Mariana Yacup
 
 ## Tecnologías
 
