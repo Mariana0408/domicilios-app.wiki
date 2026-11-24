@@ -7,14 +7,6 @@ Colección: [`postman/Domicilios.postman_collection.json`](../tree/main/postman)
 **39 peticiones · 63 verificaciones · 63 aprobadas · 0 fallidas**
 
 
-## Cómo ejecutarlas
-
-1. Ejecutar la aplicación Spring Boot.
-2. En Postman: **Import** → seleccionar el archivo de la colección.
-3. Clic derecho sobre la colección → **Run** → **Start run**.
-
-La colección crea sus propios datos de prueba (cliente `1000000099`, domiciliario `1000000098`, un establecimiento, una dirección y dos solicitudes) y al final los elimina, así que se puede ejecutar varias veces sin dañar la base de datos.
-
 ## Casos de prueba
 
 | # | Caso | Esperado | Qué valida |
