@@ -6,11 +6,13 @@ Sistema para organizar y controlar la información de los establecimientos aliad
 
 ## Integrantes
 
-| Nombre | Código | Usuario de GitHub |
+| Nombre | Código |
 |---|---|---|
-| [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
-| [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
-| [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Mariana Vivero Aristizábal | 22500473 |  
+| Mariana Pineda Yacup |  | ?|
+| Laura Correa Duque | ? |
+| Daniela Cabrera | ? |
+
 
 ## Tecnologías
 
