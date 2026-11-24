@@ -6,23 +6,28 @@ Sistema para organizar y controlar la información de los establecimientos aliad
 
 ## Integrantes
 
-Mariana Vivero, Laura Correa, Daniela Cabrera, Mariana Yacup
+| Nombre | Usuario de GitHub |
+|---|---|
+| Daniela Cabrera Ospina |
+| Laura Elena Correa Duque | 
+| Mariana Vivero Aristizabal |
+| Mariana Pineda Yacup |
 
 ## Tecnologías
 
 | Capa | Tecnología |
 |---|---|
-| Base de datos | MySQL 8 |
+| Base de datos | MySQL 8 (tablas, triggers, funciones, procedimientos, cursor y vistas) |
 | Backend | Java 17 · Spring Boot 3.3 (Spring Web + Spring JDBC) |
 | Interfaz gráfica | HTML, CSS y JavaScript servidos por Spring Boot |
-| Pruebas | Postman (colección con 39 peticiones y 63 verificaciones) |
+| Pruebas | Postman (61 peticiones y 106 verificaciones) y pruebas SQL en MySQL Workbench |
 | Control de versiones y documentación | GitHub y GitHub Wiki |
 
 ## Arquitectura general
 
 ```
 Interfaz web (navegador)  →  API REST (Spring Boot)  →  MySQL (ProyectoIntegrador)
-       index.html / app.js       /api/solicitudes, ...       18 tablas
+       index.html / app.js       /api/solicitudes, ...       15 tablas + AuditoriaSolicitud
                                        ↑
                                 Postman (pruebas)
 ```
@@ -34,13 +39,13 @@ Interfaz web (navegador)  →  API REST (Spring Boot)  →  MySQL (ProyectoInteg
 | 1 | Modelado de la base de datos (MER y MR) | [[Modelo de datos]] |
 | 2 | Script SQL y consultas | [[Base de datos SQL y consultas]] |
 | 3 | Objetos procedimentales | [[Objetos procedimentales]] |
-| 4 | Backend, interfaz, pruebas y documentación | [[Backend y API REST]] · [[Interfaz gráfica]] · [[Pruebas con Postman]] |
+| 4 | Backend, interfaz, pruebas y documentación | [[Backend y API REST]] · [[Interfaz Gráfica]] · [[Pruebas con Postman]] |
 
 ## Estructura del repositorio
 
 ```
 domicilios-app/
-├── base-de-datos/ProyectoIntegrador.sql   script de creación, datos y consultas
+├── base-de-datos/                         scripts SQL 01 a 04 (tablas, Entrega 3, Entrega 4 y pruebas)
 ├── postman/                               colección de pruebas
 ├── src/main/java/co/edu/uao/domicilios/   backend Spring Boot
 ├── src/main/resources/static/             interfaz gráfica
