@@ -10,22 +10,15 @@
 
 ## Modelo entidad-relación (MER)
 
-<img width="2359" height="1148" alt="bd1" src="https://github.com/user-attachments/assets/4a5d4cbf-8a5f-45f3-b81c-1d8659226612" />
+[Pegue aquí la imagen del MER]
 
 ## Modelo relacional (MR)
 
-<img width="2261" height="821" alt="bd2" src="https://github.com/user-attachments/assets/91399cfc-a4ab-4c7a-bc71-b157eb1ddd4a" />
-
+[Pegue aquí la imagen del modelo relacional]
 
 ## Tablas
 
-<img width="658" height="117" alt="bd7" src="https://github.com/user-attachments/assets/3879fde0-efe7-4371-bd97-a521179f3977" />
-<img width="160" height="228" alt="bd6" src="https://github.com/user-attachments/assets/54284215-15d9-414f-8a35-0240691bce76" />
-<img width="658" height="91" alt="bd5" src="https://github.com/user-attachments/assets/937d7d8d-f5fe-4a57-b48f-5b48410cdd28" />
-<img width="658" height="205" alt="bd4" src="https://github.com/user-attachments/assets/cb8ae959-d01a-430a-9699-7683865ac7ba" />
-<img width="658" height="287" alt="bd3" src="https://github.com/user-attachments/assets/a89926b9-019d-4b70-b3db-8bbedd3e3748" />
-
-La base de datos `ProyectoIntegrador` tiene **18 tablas**.
+La base de datos `ProyectoIntegrador` tiene **15 tablas** en el modelo (7 principales, 2 geográficas y 6 catálogos). En la Entrega 4 se agregó la tabla de apoyo `AuditoriaSolicitud`, que guarda el historial de cada solicitud.
 
 ### Tablas principales
 
@@ -81,10 +74,12 @@ La base de datos `ProyectoIntegrador` tiene **18 tablas**.
 
 | Regla | Dónde se garantiza |
 |---|---|
-| Una solicitud tiene un único lugar de recogida: establecimiento **o** dirección externa | Backend (`SolicitudController`) |
-| La dirección de entrega debe pertenecer al cliente de la solicitud | Backend (`SolicitudController`) |
-| Al asignar un domiciliario se registran la fecha y la hora de asignación | Backend (`/asignar`) |
-| Solo se asignan domiciliarios activos | Backend (`/asignar`) |
-| El estado avanza Creada → Asignada → En curso → Finalizada, o Cancelada antes de finalizar | Backend (`/estado`) |
-| Un incidente no puede ser anterior a la creación de la solicitud | Backend (`IncidenteController`) |
+| Una solicitud tiene un único lugar de recogida: establecimiento **o** dirección externa | Trigger `trg_validar_solicitud_insert` y backend |
+| La dirección de entrega debe pertenecer al cliente de la solicitud | Trigger `trg_validar_solicitud_insert` y backend |
+| El monto debe ser mayor que 0 y toda solicitud nueva queda Creada y sin domiciliario | Trigger `trg_validar_solicitud_insert` y backend |
+| Solo se asignan domiciliarios activos, que no sean el mismo cliente y con menos de 2 solicitudes activas | Trigger `trg_validar_domiciliario` y backend |
+| El estado avanza Creada → Asignada → En curso → Finalizada, o Cancelada antes de finalizar | Trigger `trg_flujo_estado_solicitud` y backend |
+| Al asignar un domiciliario se registran la fecha y la hora de asignación | Trigger `trg_flujo_estado_solicitud` y backend |
+| Un incidente solo se registra en solicitudes con domiciliario y no puede ser anterior a la solicitud | Trigger `trg_validar_incidente` y backend |
+| No se puede inactivar un domiciliario con solicitudes activas | Trigger `trg_validar_inactivar_domiciliario` y backend |
 | No se borran registros que tienen datos relacionados | MySQL (llaves foráneas) |
