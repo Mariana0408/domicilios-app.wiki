@@ -1,11 +1,20 @@
 # Base de datos SQL y consultas
 
-Script completo: [`base-de-datos/ProyectoIntegrador.sql`](../blob/main/base-de-datos/ProyectoIntegrador.sql)
+Scripts en la carpeta `base-de-datos` del repositorio:
 
-## Organización del script
+| # | Archivo | Contenido | Cómo se ejecuta |
+|---|---|---|---|
+| 1 | `01_ProyectoIntegrador.sql` | Base de datos, 15 tablas, datos de prueba y consultas | Completo |
+| 2 | `02_Entrega3_LenguajeProcedimental.sql` | Objetos procedimentales de la Entrega 3 | Completo |
+| 3 | `03_Entrega4_Backend.sql` | Auditoría, triggers de reglas, procedimientos de operación y vistas | Completo |
+| 4 | `04_Pruebas_Entrega3_y_4.sql` | Pruebas de los objetos de las Entregas 3 y 4 | Una por una |
+
+Ver [[Objetos procedimentales]] para el detalle de los scripts 2 a 4.
+
+## Organización del script 01
 
 1. `CREATE DATABASE ProyectoIntegrador`
-2. Creación de las 18 tablas con sus llaves primarias, foráneas, `NOT NULL` y `UNIQUE`
+2. Creación de las 15 tablas con sus llaves primarias, foráneas, `NOT NULL` y `UNIQUE`
 3. Datos de prueba
 4. Consultas
 
