@@ -6,12 +6,12 @@ Sistema para organizar y controlar la información de los establecimientos aliad
 
 ## Integrantes
 
-| Nombre | Usuario de GitHub |
-|---|---|
-| Daniela Cabrera Ospina |
-| Laura Elena Correa Duque | 
-| Mariana Vivero Aristizabal |
-| Mariana Pineda Yacup |
+
+
+Daniela Cabrera Ospina 
+Laura Elena Correa Duque 
+ Mariana Vivero Aristizabal
+ Mariana Pineda Yacup
 
 ## Tecnologías
 
